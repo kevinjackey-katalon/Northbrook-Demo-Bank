@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northbrook Demo Bank - Personal Banking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="demo-banner">Demo site for testing. Northbrook Demo Bank is a fictional brand.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Northbrook <span>Demo Bank</span></a>
+      <nav class="main-nav">
+        <a href="#home-loans">Home loans</a>
+        <a href="#personal-loans">Personal loans</a>
+        <a href="#online-banking">Online banking</a>
+        <a href="#accounts">Accounts</a>
+        <a href="#support">Support</a>
+      </nav>
+      <a href="register.html" class="btn btn-small">Register online</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home-loans">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Home loans</p>
+          <h1>Plan your next home purchase</h1>
+          <p>Compare home loan options and start your application online at a time that suits you.</p>
+          <div class="cta-row">
+            <a href="#home-loan-details" class="btn btn-secondary">Learn more</a>
+            <a href="register.html?product=home-loan" class="btn btn-primary">Apply for a home loan</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Start your home buying journey</h3>
+          <p>Get an estimate of how much you could borrow in a few minutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="home-loan-details">
+      <div class="container">
+        <h2>Home loans</h2>
+        <p>Fixed and variable rate options are available for purchases, renovations and refinancing. Applications can be started online and completed with a branch adviser.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="personal-loans">
+      <div class="container">
+        <h2>Personal loan</h2>
+        <p>Borrow for travel, study, or planned expenses with a simple online application and fixed monthly repayments.</p>
+        <a href="#personal-loan-details" class="btn btn-secondary">Learn more</a>
+        <a href="register.html?product=personal-loan" class="btn btn-primary">Apply online</a>
+        <div id="personal-loan-details" class="detail-box">
+          <p>Loans can be applied for online. Decisions are shared by email once your details have been reviewed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rewards">
+      <div class="container">
+        <h2>Northbrook Rewards</h2>
+        <p>Earn reward points on everyday card spending and redeem them for account credit.</p>
+        <ul class="feature-list">
+          <li>Earn one point for every euro spent at participating merchants.</li>
+          <li>Redeem points as credit on your card statement.</li>
+          <li>See the full list of participating merchants on the rewards details page.</li>
+        </ul>
+        <a href="#rewards-details" class="btn btn-secondary">Learn more</a>
+        <div id="rewards-details" class="detail-box">
+          <p>Merchant list: Harbour Grocers, City Fuel, Lakeside Pharmacy, Metro Travel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="online-banking">
+      <div class="container">
+        <h2>Online banking</h2>
+        <p>Manage your day-to-day banking online, at any time, from your computer.</p>
+        <div class="card-grid">
+          <div class="card">
+            <h3>View accounts, cards and loans</h3>
+            <p>See balances and recent activity for every product in one place.</p>
+          </div>
+          <div class="card">
+            <h3>Make payments</h3>
+            <p>Pay bills and set up one-off or recurring payments.</p>
+          </div>
+          <div class="card">
+            <h3>Transfer funds</h3>
+            <p>Send money between your accounts or to other customers.</p>
+          </div>
+        </div>
+        <p class="note">All transactions listed here are carried out through the web channel.</p>
+        <a href="#online-banking-details" class="btn btn-secondary">Learn more</a>
+        <div id="online-banking-details" class="detail-box">
+          <p>Online banking details: sign in to view your full transaction history, schedule payments, and manage your accounts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="digital-wallets">
+      <div class="container">
+        <h2>Digital wallets</h2>
+        <p>Add your Northbrook card to a digital wallet on a compatible smartphone or smartwatch and pay with a tap. Contactless payments are quick and simple.</p>
+        <a href="#digital-wallet-details" class="btn btn-secondary">Learn more</a>
+        <div id="digital-wallet-details" class="detail-box">
+          <p>Digital wallet details: step-by-step instructions for adding a card to your device.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="accounts">
+      <div class="container">
+        <h2>Choose the account that suits you</h2>
+        <div class="tabs" role="tablist">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="basic">Basic</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="current">Current</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="joint">Joint</button>
+        </div>
+        <div class="tab-panel active" id="panel-basic">
+          <p>Basic Account: everyday banking with a monthly fee of €2.00.</p>
+          <a href="#basic-details" class="btn btn-secondary">Learn more</a>
+          <div id="basic-details" class="detail-box"><p>Basic Account details: includes online banking, a debit card, and standard transfers.</p></div>
+        </div>
+        <div class="tab-panel" id="panel-current">
+          <p>Current Account: a flexible account for daily spending with an optional overdraft.</p>
+          <a href="#current-details" class="btn btn-secondary">Learn more</a>
+          <div id="current-details" class="detail-box"><p>Current Account details: includes online banking, a debit card, and an optional overdraft facility.</p></div>
+        </div>
+        <div class="tab-panel" id="panel-joint">
+          <p>Joint Account: shared banking for two account holders with separate online access.</p>
+          <a href="#joint-details" class="btn btn-secondary">Learn more</a>
+          <div id="joint-details" class="detail-box"><p>Joint Account details: both holders can view the account and make transactions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="register-cta">
+      <div class="container cta-banner">
+        <div>
+          <h2>Banking made simple</h2>
+          <p>View your accounts, cards and loans, check balances, make payments, and set up transfers and time deposits online.</p>
+        </div>
+        <a href="register.html" class="btn btn-primary">Register online</a>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sustainability">
+      <div class="container">
+        <h2>We believe in a greener world</h2>
+        <p>Mastercard cards issued by Northbrook are made from biodegradable material, which requires 82% less PVC to produce. Biodegradable Visa cards are planned for the coming year.</p>
+        <a href="#sustainability-details" class="btn btn-secondary">Corporate responsibility</a>
+        <div id="sustainability-details" class="detail-box"><p>Corporate responsibility report: our approach to sustainable products and operations.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <h2>Support</h2>
+        <div class="support-grid">
+          <div class="card">
+            <h3>Book a meeting</h3>
+            <p>Arrange an online or in-branch meeting with an adviser.</p>
+            <a href="#book-meeting" class="btn btn-secondary">Book a meeting</a>
+          </div>
+          <div class="card">
+            <h3>Contact us</h3>
+            <p>Free local calls: <strong>0800 000 000</strong></p>
+            <p>From abroad: <strong>+00 000 000 000</strong></p>
+            <p>Opening hours: Mon–Fri 07:45–18:00, Sat 09:00–14:00, excluding bank holidays.</p>
+          </div>
+          <div class="card">
+            <h3>Immediate help</h3>
+            <ul class="link-list">
+              <li><a href="#security-centre">Security centre</a></li>
+              <li><a href="#lost-card">Lost or stolen card</a></li>
+              <li><a href="#feedback">Suggestions and complaints</a></li>
+              <li><a href="#forgot-login">Forgot login details</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Northbrook Demo Bank is a fictional brand created for software testing. It is not a real financial institution.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

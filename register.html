@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Northbrook Demo Bank</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="demo-banner">Demo site for testing. Northbrook Demo Bank is a fictional brand.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Northbrook <span>Demo Bank</span></a>
+      <a href="index.html" class="btn btn-small btn-secondary">Back to home</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="form-card">
+        <h2>Register online</h2>
+        <p>Start your online registration. This is a demo page, so no personal data is stored.</p>
+        <form action="#" method="get" onsubmit="return false;">
+          <label for="product">Product of interest</label>
+          <select id="product" name="product">
+            <option value="general">General enquiry</option>
+            <option value="home-loan">Home loan</option>
+            <option value="personal-loan">Personal loan</option>
+            <option value="current-account">Current account</option>
+          </select>
+
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Example">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="jane@example.com">
+
+          <button type="submit" class="btn btn-primary">Continue</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Northbrook Demo Bank is a fictional brand created for software testing. It is not a real financial institution.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
