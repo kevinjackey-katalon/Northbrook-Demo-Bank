@@ -49,5 +49,21 @@
     </div>
   </footer>
 
+  <script>
+    // Preselect the product named in the query string (e.g. ?product=home-loan).
+    // Only values that match an existing option are applied.
+    (function () {
+      var product = new URLSearchParams(window.location.search).get('product');
+      var select = document.getElementById('product');
+      if (!product) return;
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === product) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    })();
+  </script>
+
 </body>
 </html>

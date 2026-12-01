@@ -33,6 +33,11 @@ p { margin: 0 0 1rem; }
 
 a { color: var(--primary); }
 
+/* Keep anchor targets clear of the sticky header (approx. 70px tall) */
+section[id] {
+  scroll-margin-top: 100px;
+}
+
 .demo-banner {
   background: #fff4d6;
   color: #6b4b00;
