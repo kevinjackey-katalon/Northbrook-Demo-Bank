@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Northbrook Demo Bank - Personal Banking</title>
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Serve the home page at the root URL. If loaded as /index.html, replace the
+    // address with / and keep any #fragment, so anchor URLs read https://host/#section.
+    if (window.location.pathname === '/index.html') {
+      window.location.replace('/' + window.location.hash);
+    }
+  </script>
 </head>
 <body>
 
